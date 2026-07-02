@@ -1,7 +1,8 @@
 # MLOps Batch Job — Rolling Mean Signal Pipeline
 
-A minimal, reproducible batch job that reads OHLCV data, computes a rolling
-mean on `close`, derives a binary signal, and writes structured metrics + logs.
+A batch job reading OHLCV data, computing a rolling mean on `close`, deriving
+a binary signal from it, and writing structured metrics + logs. Runs are
+deterministic and reproducible (seeded via config).
 
 ## What it does
 
