@@ -25,7 +25,7 @@ def load_config(config_path: str) -> dict:
         config = yaml.safe_load(f)
 
     if not isinstance(config, dict):
-        raise ValueError("Config file is empty or not a valid YAML mapping")
+        raise ValueError("Config.yaml file found empty or not a valid YAML mapping")
 
     missing = [field for field in REQUIRED_CONFIG_FIELDS if field not in config]
     if missing:
@@ -66,7 +66,7 @@ def main():
 
     setup_logging(args.log_file)
     start_time = time.perf_counter()
-    logging.info("Job started")
+    logging.info("Job's started")
 
     version = "v1"  # fallback used only if config fails to load before this point
     try:
@@ -74,7 +74,7 @@ def main():
         version = config["version"]
         seed, window = config["seed"], config["window"]
         np.random.seed(seed)
-        logging.info(f"Config loaded and validated: seed={seed}, window={window}, version={version}")
+        logging.info(f"Config.yaml loaded and validated: seed={seed}, window={window}, version={version}")
 
         df = load_dataset(args.input)
         logging.info(f"Rows loaded: {len(df)}")
