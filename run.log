@@ -1,7 +1,7 @@
-2026-07-02 22:48:32,455 [INFO] Job started
-2026-07-02 22:48:32,456 [INFO] Config loaded and validated: seed=42, window=5, version=v1
-2026-07-02 22:48:32,505 [INFO] Rows loaded: 10000
-2026-07-02 22:48:32,510 [INFO] Rolling mean computed on 'close' with window=5
-2026-07-02 22:48:32,514 [INFO] Signal generated: 1 if close > rolling_mean else 0 (NaN where rolling_mean undefined)
-2026-07-02 22:48:32,515 [INFO] Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 59, 'seed': 42, 'status': 'success'}
-2026-07-02 22:48:32,516 [INFO] Job ended: status=success
+2026-07-02 23:18:17,671 [INFO] Job started
+2026-07-02 23:18:17,671 [INFO] Config loaded and validated: seed=42, window=5, version=v1
+2026-07-02 23:18:17,692 [INFO] Rows loaded: 10000
+2026-07-02 23:18:17,699 [INFO] Rolling mean computed on 'close' with window=5
+2026-07-02 23:18:17,700 [INFO] Signal generated: 1 if close > rolling_mean else 0 (NaN where rolling_mean undefined)
+2026-07-02 23:18:17,700 [INFO] Metrics summary: {'version': 'v1', 'rows_processed': 10000, 'metric': 'signal_rate', 'value': 0.4991, 'latency_ms': 29, 'seed': 42, 'status': 'success'}
+2026-07-02 23:18:17,701 [INFO] Job ended: status=success

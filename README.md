@@ -26,8 +26,8 @@ pip install -r requirements.txt
 python run.py --input data.csv --config config.yaml --output metrics.json --log-file run.log
 ```
 
-Sample `data.csv` (10,000 synthetic OHLCV rows, deterministically generated
-with seed 42 via `generate_data.py`) is included in this repo.
+The provided `data.csv` (10,000 rows of minute-level OHLCV data) is included
+in this repo.
 
 ## Docker
 
@@ -72,8 +72,9 @@ non-zero on failure.
 - The first `window - 1` rows (insufficient history for a rolling mean) are
   assigned `NaN` for `signal` and excluded from `signal_rate`; they are still
   counted in `rows_processed`, which reflects total rows read.
-- `data.csv` in this repo is synthetic sample data (not real market data),
-  generated once with `numpy.random.seed(42)` for reproducibility — see
-  `generate_data.py`.
+- The provided dataset was exported with each line wrapped in quotes (a
+  spreadsheet-export artifact that makes CSV parsers read it as one column);
+  the copy in this repo has those wrapping quotes stripped so it parses as a
+  normal 7-column CSV. No values were changed.
 - Config validation only checks for the presence of `seed`, `window`, and
   `version`; type coercion is left to PyYAML's native parsing.
